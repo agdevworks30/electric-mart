@@ -1,0 +1,34 @@
+C:\Users\Archi Garg\Desktop\DemoApplication\DemoApplication.DAL\bin\Debug\net8.0\DemoApplication.DAL.deps.json
+C:\Users\Archi Garg\Desktop\DemoApplication\DemoApplication.DAL\bin\Debug\net8.0\DemoApplication.DAL.runtimeconfig.json
+C:\Users\Archi Garg\Desktop\DemoApplication\DemoApplication.DAL\bin\Debug\net8.0\DemoApplication.DAL.dll
+C:\Users\Archi Garg\Desktop\DemoApplication\DemoApplication.DAL\bin\Debug\net8.0\DemoApplication.DAL.pdb
+C:\Users\Archi Garg\Desktop\DemoApplication\DemoApplication.DAL\bin\Debug\net8.0\DemoApplication.Model.dll
+C:\Users\Archi Garg\Desktop\DemoApplication\DemoApplication.DAL\bin\Debug\net8.0\DemoApplication.Model.pdb
+C:\Users\Archi Garg\Desktop\DemoApplication\DemoApplication.DAL\obj\Debug\net8.0\DemoApplication.DAL.csproj.AssemblyReference.cache
+C:\Users\Archi Garg\Desktop\DemoApplication\DemoApplication.DAL\obj\Debug\net8.0\DemoApplication.DAL.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Archi Garg\Desktop\DemoApplication\DemoApplication.DAL\obj\Debug\net8.0\DemoApplication.DAL.AssemblyInfoInputs.cache
+C:\Users\Archi Garg\Desktop\DemoApplication\DemoApplication.DAL\obj\Debug\net8.0\DemoApplication.DAL.AssemblyInfo.cs
+C:\Users\Archi Garg\Desktop\DemoApplication\DemoApplication.DAL\obj\Debug\net8.0\DemoApplication.DAL.csproj.CoreCompileInputs.cache
+C:\Users\Archi Garg\Desktop\DemoApplication\DemoApplication.DAL\obj\Debug\net8.0\DemoAppl.F3365576.Up2Date
+C:\Users\Archi Garg\Desktop\DemoApplication\DemoApplication.DAL\obj\Debug\net8.0\DemoApplication.DAL.dll
+C:\Users\Archi Garg\Desktop\DemoApplication\DemoApplication.DAL\obj\Debug\net8.0\refint\DemoApplication.DAL.dll
+C:\Users\Archi Garg\Desktop\DemoApplication\DemoApplication.DAL\obj\Debug\net8.0\DemoApplication.DAL.pdb
+C:\Users\Archi Garg\Desktop\DemoApplication\DemoApplication.DAL\obj\Debug\net8.0\DemoApplication.DAL.genruntimeconfig.cache
+C:\Users\Archi Garg\Desktop\DemoApplication\DemoApplication.DAL\obj\Debug\net8.0\ref\DemoApplication.DAL.dll
+C:\Users\archi\OneDrive\Desktop\New folder (2)\electric-mart\DemoApplication.DAL\bin\Debug\net8.0\DemoApplication.DAL.deps.json
+C:\Users\archi\OneDrive\Desktop\New folder (2)\electric-mart\DemoApplication.DAL\bin\Debug\net8.0\DemoApplication.DAL.runtimeconfig.json
+C:\Users\archi\OneDrive\Desktop\New folder (2)\electric-mart\DemoApplication.DAL\bin\Debug\net8.0\DemoApplication.DAL.dll
+C:\Users\archi\OneDrive\Desktop\New folder (2)\electric-mart\DemoApplication.DAL\bin\Debug\net8.0\DemoApplication.DAL.pdb
+C:\Users\archi\OneDrive\Desktop\New folder (2)\electric-mart\DemoApplication.DAL\bin\Debug\net8.0\DemoApplication.Model.dll
+C:\Users\archi\OneDrive\Desktop\New folder (2)\electric-mart\DemoApplication.DAL\bin\Debug\net8.0\DemoApplication.Model.pdb
+C:\Users\archi\OneDrive\Desktop\New folder (2)\electric-mart\DemoApplication.DAL\obj\Debug\net8.0\DemoApplication.DAL.csproj.AssemblyReference.cache
+C:\Users\archi\OneDrive\Desktop\New folder (2)\electric-mart\DemoApplication.DAL\obj\Debug\net8.0\DemoApplication.DAL.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\archi\OneDrive\Desktop\New folder (2)\electric-mart\DemoApplication.DAL\obj\Debug\net8.0\DemoApplication.DAL.AssemblyInfoInputs.cache
+C:\Users\archi\OneDrive\Desktop\New folder (2)\electric-mart\DemoApplication.DAL\obj\Debug\net8.0\DemoApplication.DAL.AssemblyInfo.cs
+C:\Users\archi\OneDrive\Desktop\New folder (2)\electric-mart\DemoApplication.DAL\obj\Debug\net8.0\DemoApplication.DAL.csproj.CoreCompileInputs.cache
+C:\Users\archi\OneDrive\Desktop\New folder (2)\electric-mart\DemoApplication.DAL\obj\Debug\net8.0\DemoAppl.F3365576.Up2Date
+C:\Users\archi\OneDrive\Desktop\New folder (2)\electric-mart\DemoApplication.DAL\obj\Debug\net8.0\DemoApplication.DAL.dll
+C:\Users\archi\OneDrive\Desktop\New folder (2)\electric-mart\DemoApplication.DAL\obj\Debug\net8.0\refint\DemoApplication.DAL.dll
+C:\Users\archi\OneDrive\Desktop\New folder (2)\electric-mart\DemoApplication.DAL\obj\Debug\net8.0\DemoApplication.DAL.pdb
+C:\Users\archi\OneDrive\Desktop\New folder (2)\electric-mart\DemoApplication.DAL\obj\Debug\net8.0\DemoApplication.DAL.genruntimeconfig.cache
+C:\Users\archi\OneDrive\Desktop\New folder (2)\electric-mart\DemoApplication.DAL\obj\Debug\net8.0\ref\DemoApplication.DAL.dll

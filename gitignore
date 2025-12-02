@@ -1,0 +1,28 @@
+# Build output
+bin/
+obj/
+Debug/
+Release/
+x64/
+x86/
+
+# .NET artifacts
+*.dll
+*.exe
+*.pdb
+*.mdb
+
+# Visual Studio
+.vs/
+*.user
+*.suo
+
+# NuGet
+*.nupkg
+packages/
+
+# Logs
+*.log
+
+# Publish
+publish/

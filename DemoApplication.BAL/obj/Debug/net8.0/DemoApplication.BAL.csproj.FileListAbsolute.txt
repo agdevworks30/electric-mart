@@ -1,0 +1,34 @@
+C:\Users\Archi Garg\Desktop\DemoApplication\DemoApplication.BAL\bin\Debug\net8.0\DemoApplication.BAL.deps.json
+C:\Users\Archi Garg\Desktop\DemoApplication\DemoApplication.BAL\bin\Debug\net8.0\DemoApplication.BAL.dll
+C:\Users\Archi Garg\Desktop\DemoApplication\DemoApplication.BAL\bin\Debug\net8.0\DemoApplication.BAL.pdb
+C:\Users\Archi Garg\Desktop\DemoApplication\DemoApplication.BAL\bin\Debug\net8.0\DemoApplication.DAL.dll
+C:\Users\Archi Garg\Desktop\DemoApplication\DemoApplication.BAL\bin\Debug\net8.0\DemoApplication.Model.dll
+C:\Users\Archi Garg\Desktop\DemoApplication\DemoApplication.BAL\bin\Debug\net8.0\DemoApplication.DAL.pdb
+C:\Users\Archi Garg\Desktop\DemoApplication\DemoApplication.BAL\bin\Debug\net8.0\DemoApplication.Model.pdb
+C:\Users\Archi Garg\Desktop\DemoApplication\DemoApplication.BAL\obj\Debug\net8.0\DemoApplication.BAL.csproj.AssemblyReference.cache
+C:\Users\Archi Garg\Desktop\DemoApplication\DemoApplication.BAL\obj\Debug\net8.0\DemoApplication.BAL.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Archi Garg\Desktop\DemoApplication\DemoApplication.BAL\obj\Debug\net8.0\DemoApplication.BAL.AssemblyInfoInputs.cache
+C:\Users\Archi Garg\Desktop\DemoApplication\DemoApplication.BAL\obj\Debug\net8.0\DemoApplication.BAL.AssemblyInfo.cs
+C:\Users\Archi Garg\Desktop\DemoApplication\DemoApplication.BAL\obj\Debug\net8.0\DemoApplication.BAL.csproj.CoreCompileInputs.cache
+C:\Users\Archi Garg\Desktop\DemoApplication\DemoApplication.BAL\obj\Debug\net8.0\DemoAppl.F3363CF4.Up2Date
+C:\Users\Archi Garg\Desktop\DemoApplication\DemoApplication.BAL\obj\Debug\net8.0\DemoApplication.BAL.dll
+C:\Users\Archi Garg\Desktop\DemoApplication\DemoApplication.BAL\obj\Debug\net8.0\refint\DemoApplication.BAL.dll
+C:\Users\Archi Garg\Desktop\DemoApplication\DemoApplication.BAL\obj\Debug\net8.0\DemoApplication.BAL.pdb
+C:\Users\Archi Garg\Desktop\DemoApplication\DemoApplication.BAL\obj\Debug\net8.0\ref\DemoApplication.BAL.dll
+C:\Users\archi\OneDrive\Desktop\New folder (2)\electric-mart\DemoApplication.BAL\bin\Debug\net8.0\DemoApplication.BAL.deps.json
+C:\Users\archi\OneDrive\Desktop\New folder (2)\electric-mart\DemoApplication.BAL\bin\Debug\net8.0\DemoApplication.BAL.dll
+C:\Users\archi\OneDrive\Desktop\New folder (2)\electric-mart\DemoApplication.BAL\bin\Debug\net8.0\DemoApplication.BAL.pdb
+C:\Users\archi\OneDrive\Desktop\New folder (2)\electric-mart\DemoApplication.BAL\bin\Debug\net8.0\DemoApplication.DAL.dll
+C:\Users\archi\OneDrive\Desktop\New folder (2)\electric-mart\DemoApplication.BAL\bin\Debug\net8.0\DemoApplication.Model.dll
+C:\Users\archi\OneDrive\Desktop\New folder (2)\electric-mart\DemoApplication.BAL\bin\Debug\net8.0\DemoApplication.DAL.pdb
+C:\Users\archi\OneDrive\Desktop\New folder (2)\electric-mart\DemoApplication.BAL\bin\Debug\net8.0\DemoApplication.Model.pdb
+C:\Users\archi\OneDrive\Desktop\New folder (2)\electric-mart\DemoApplication.BAL\obj\Debug\net8.0\DemoApplication.BAL.csproj.AssemblyReference.cache
+C:\Users\archi\OneDrive\Desktop\New folder (2)\electric-mart\DemoApplication.BAL\obj\Debug\net8.0\DemoApplication.BAL.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\archi\OneDrive\Desktop\New folder (2)\electric-mart\DemoApplication.BAL\obj\Debug\net8.0\DemoApplication.BAL.AssemblyInfoInputs.cache
+C:\Users\archi\OneDrive\Desktop\New folder (2)\electric-mart\DemoApplication.BAL\obj\Debug\net8.0\DemoApplication.BAL.AssemblyInfo.cs
+C:\Users\archi\OneDrive\Desktop\New folder (2)\electric-mart\DemoApplication.BAL\obj\Debug\net8.0\DemoApplication.BAL.csproj.CoreCompileInputs.cache
+C:\Users\archi\OneDrive\Desktop\New folder (2)\electric-mart\DemoApplication.BAL\obj\Debug\net8.0\DemoAppl.F3363CF4.Up2Date
+C:\Users\archi\OneDrive\Desktop\New folder (2)\electric-mart\DemoApplication.BAL\obj\Debug\net8.0\DemoApplication.BAL.dll
+C:\Users\archi\OneDrive\Desktop\New folder (2)\electric-mart\DemoApplication.BAL\obj\Debug\net8.0\refint\DemoApplication.BAL.dll
+C:\Users\archi\OneDrive\Desktop\New folder (2)\electric-mart\DemoApplication.BAL\obj\Debug\net8.0\DemoApplication.BAL.pdb
+C:\Users\archi\OneDrive\Desktop\New folder (2)\electric-mart\DemoApplication.BAL\obj\Debug\net8.0\ref\DemoApplication.BAL.dll

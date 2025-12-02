@@ -1,0 +1,22 @@
+C:\Users\Archi Garg\Desktop\DemoApplication\DemoApplication.Model\bin\Debug\net8.0\DemoApplication.Model.deps.json
+C:\Users\Archi Garg\Desktop\DemoApplication\DemoApplication.Model\bin\Debug\net8.0\DemoApplication.Model.dll
+C:\Users\Archi Garg\Desktop\DemoApplication\DemoApplication.Model\bin\Debug\net8.0\DemoApplication.Model.pdb
+C:\Users\Archi Garg\Desktop\DemoApplication\DemoApplication.Model\obj\Debug\net8.0\DemoApplication.Model.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Archi Garg\Desktop\DemoApplication\DemoApplication.Model\obj\Debug\net8.0\DemoApplication.Model.AssemblyInfoInputs.cache
+C:\Users\Archi Garg\Desktop\DemoApplication\DemoApplication.Model\obj\Debug\net8.0\DemoApplication.Model.AssemblyInfo.cs
+C:\Users\Archi Garg\Desktop\DemoApplication\DemoApplication.Model\obj\Debug\net8.0\DemoApplication.Model.csproj.CoreCompileInputs.cache
+C:\Users\Archi Garg\Desktop\DemoApplication\DemoApplication.Model\obj\Debug\net8.0\DemoApplication.Model.dll
+C:\Users\Archi Garg\Desktop\DemoApplication\DemoApplication.Model\obj\Debug\net8.0\refint\DemoApplication.Model.dll
+C:\Users\Archi Garg\Desktop\DemoApplication\DemoApplication.Model\obj\Debug\net8.0\DemoApplication.Model.pdb
+C:\Users\Archi Garg\Desktop\DemoApplication\DemoApplication.Model\obj\Debug\net8.0\ref\DemoApplication.Model.dll
+C:\Users\archi\OneDrive\Desktop\New folder (2)\electric-mart\DemoApplication.Model\bin\Debug\net8.0\DemoApplication.Model.deps.json
+C:\Users\archi\OneDrive\Desktop\New folder (2)\electric-mart\DemoApplication.Model\bin\Debug\net8.0\DemoApplication.Model.dll
+C:\Users\archi\OneDrive\Desktop\New folder (2)\electric-mart\DemoApplication.Model\bin\Debug\net8.0\DemoApplication.Model.pdb
+C:\Users\archi\OneDrive\Desktop\New folder (2)\electric-mart\DemoApplication.Model\obj\Debug\net8.0\DemoApplication.Model.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\archi\OneDrive\Desktop\New folder (2)\electric-mart\DemoApplication.Model\obj\Debug\net8.0\DemoApplication.Model.AssemblyInfoInputs.cache
+C:\Users\archi\OneDrive\Desktop\New folder (2)\electric-mart\DemoApplication.Model\obj\Debug\net8.0\DemoApplication.Model.AssemblyInfo.cs
+C:\Users\archi\OneDrive\Desktop\New folder (2)\electric-mart\DemoApplication.Model\obj\Debug\net8.0\DemoApplication.Model.csproj.CoreCompileInputs.cache
+C:\Users\archi\OneDrive\Desktop\New folder (2)\electric-mart\DemoApplication.Model\obj\Debug\net8.0\DemoApplication.Model.dll
+C:\Users\archi\OneDrive\Desktop\New folder (2)\electric-mart\DemoApplication.Model\obj\Debug\net8.0\refint\DemoApplication.Model.dll
+C:\Users\archi\OneDrive\Desktop\New folder (2)\electric-mart\DemoApplication.Model\obj\Debug\net8.0\DemoApplication.Model.pdb
+C:\Users\archi\OneDrive\Desktop\New folder (2)\electric-mart\DemoApplication.Model\obj\Debug\net8.0\ref\DemoApplication.Model.dll
